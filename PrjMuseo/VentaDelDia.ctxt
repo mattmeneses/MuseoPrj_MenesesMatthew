@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=VentaDelDia
+comment1.params=
+comment1.target=VentaDelDia()
+comment2.params=boleto
+comment2.target=void\ registrarVentaBoleto(BoletoMuseo)
+comment3.params=
+comment3.target=double\ calcularTotalVentaDelDia()
+comment4.params=
+comment4.target=java.lang.String\ establecerFechaDeLaVenta()
+comment5.params=
+comment5.target=java.lang.String\ toString()
+numComments=6

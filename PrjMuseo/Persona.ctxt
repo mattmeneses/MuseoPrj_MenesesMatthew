@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Persona
+comment1.params=nombre\ ident
+comment1.target=Persona(java.lang.String,\ java.lang.String)
+comment2.params=nombre
+comment2.target=Persona(java.lang.String)
+comment3.params=pIdentificacion
+comment3.target=void\ setidentificacion(java.lang.String)
+comment4.params=pMiBoleto
+comment4.target=void\ asignarBoleto(BoletoMuseo)
+comment5.params=
+comment5.target=int\ consultarMiNumeroDeBoleto()
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7
